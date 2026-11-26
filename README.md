@@ -119,3 +119,5 @@ Jinja 模板基底為 Z.ai 原版（chat_template.jinja.bak-zai-original-2026102
 這是既有來源表的逐條整理，不是所有 GLM 問題的完整清單，也不保證其他版本或環境會得到相同結果。條目中的狀態與參數是原紀錄的歷史描述；本次文件整理沒有重新跑 live 驗證，不能據此判斷目前正式環境的狀態。
 
 私人原始紀錄、客戶資料、環境設定、對話紀錄與 Git 歷史不屬於這份文件包。
+
+同系列「不踩坑」repo：[no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38)（Qwen3.8 輸出模板）、[no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace)（Google Workspace 整合）、[no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek)（DeepSeek Maya-DS）。

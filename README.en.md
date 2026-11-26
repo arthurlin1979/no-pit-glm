@@ -119,3 +119,5 @@ The Jinja template is derived from the Z.ai original (chat_template.jinja.bak-za
 This is a curated consolidation of existing records, not a complete list of all GLM issues, and does not guarantee the same results in other versions or environments. Status and parameters are historical records; this document package did not re-run live validation and cannot be taken as a guarantee of current production state.
 
 Private raw records, customer data, environment settings, conversation logs, and Git history are not part of this document package.
+
+Sibling "no-pit" repos: [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) (Qwen3.8 chat template), [no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace) (Google Workspace integration), [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) (DeepSeek Maya-DS).
