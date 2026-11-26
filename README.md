@@ -2,6 +2,8 @@
 
 [English version](README.en.md)
 
+![鎮站之貓](assets/pet.jpg)
+
 更新日期：2026-10-28
 
 給 AI agents 與開發者使用的 GLM-5.3-Flash 整合經驗：Jinja 輸出紀律 + OpenAI-compatible Proxy + Caller 端驗證，三層防護，讓 Mac Studio 上的 GLM 不再踩坑。

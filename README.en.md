@@ -2,6 +2,8 @@
 
 [中文版](README.md)
 
+![House cat](assets/pet.jpg)
+
 Updated: 2026-10-28
 
 Practical experience for AI agents and developers integrating GLM-5.3-Flash: Jinja output discipline + OpenAI-compatible proxy + caller-side validation — three layers of defense so GLM on Mac Studio stops tripping you up.
