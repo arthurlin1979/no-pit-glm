@@ -120,4 +120,15 @@ This is a curated consolidation of existing records, not a complete list of all 
 
 Private raw records, customer data, environment settings, conversation logs, and Git history are not part of this document package.
 
-Sibling "no-pit" repos: [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) (Qwen3.8 chat template), [no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace) (Google Workspace integration), [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) (DeepSeek Maya-DS).
+## The no-pit family
+
+Sibling "no-pit" open-source repos, cross-linked from every homepage:
+
+| Repo | What it covers |
+|---|---|
+| [no-pit-llm-test-100](https://github.com/arthurlin1979/no-pit-llm-test-100) | LLM agent exam: hard v1.3 (100 items) + easy v0.1 (105 items), scorer and benchmark reports |
+| [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) | Qwen3.8 output templates (chat template) |
+| [no-pit-qwen4](https://github.com/arthurlin1979/no-pit-qwen4) | Qwen4-35B-A3B output-discipline contract (encoder injection + tool discipline) |
+| [no-pit-glm](https://github.com/arthurlin1979/no-pit-glm) (this repo) | GLM-5.3-Flash three-layer defense (output discipline + OpenAI-compatible proxy) |
+| [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) | DeepSeek V4.1 Flash / Maya-DS output contract, slots cache and reapply scripts |
+| [no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace) | Google Workspace integration field guide for AI agents |

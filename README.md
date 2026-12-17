@@ -120,4 +120,15 @@ Jinja 模板基底為 Z.ai 原版（chat_template.jinja.bak-zai-original-2026102
 
 私人原始紀錄、客戶資料、環境設定、對話紀錄與 Git 歷史不屬於這份文件包。
 
-同系列「不踩坑」repo：[no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38)（Qwen3.8 輸出模板）、[no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace)（Google Workspace 整合）、[no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek)（DeepSeek Maya-DS）。
+## no-pit 家族
+
+同系列「不踩坑」開放原始碼 repo，首頁互相連結：
+
+| Repo | 內容 |
+|---|---|
+| [no-pit-llm-test-100](https://github.com/arthurlin1979/no-pit-llm-test-100) | LLM agent 考卷：困難版 v1.3（100 題）＋簡單版 v0.1（105 題）、判分與實測報告 |
+| [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) | Qwen3.8 系列輸出模板（chat template） |
+| [no-pit-qwen4](https://github.com/arthurlin1979/no-pit-qwen4) | Qwen4-35B-A3B 輸出紀律合約（encoder 注入＋工具紀律） |
+| [no-pit-glm](https://github.com/arthurlin1979/no-pit-glm) （本 repo） | GLM-5.3-Flash 三層防護（輸出紀律＋OpenAI 相容 proxy） |
+| [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) | DeepSeek V4.1 Flash／Maya-DS 輸出合約、slots cache 與重套腳本 |
+| [no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace) | Google Workspace 整合踩坑指南（AI agent 角度） |
